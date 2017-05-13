@@ -1,6 +1,6 @@
 # Apartment Sale         
 ## Idea Of The Project  
-My appliction represents apartment sale servise for Users.
+My application represents apartment sale servise for Users.
 
 ## Business requirements
 * Store information about available apartments;
