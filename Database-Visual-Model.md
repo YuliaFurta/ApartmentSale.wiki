@@ -1,1 +1,1 @@
-![](https://drive.google.com/open?id=0B-RNKgV1cI6mS2FIbElkcVhqLUk)
+![diagram](https://github.com/YuliaFurta/ApartmentSale/blob/master/diagram.png)
